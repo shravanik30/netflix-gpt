@@ -13,12 +13,12 @@
     "react-scripts": "5.0.1",
     "web-vitals": "^2.1.4"
   },
- "scripts": {
-  "start": "craco start",
-  "build": "craco build",
-  "test": "craco test",
-  "eject": "react-scripts eject"
-},
+  "scripts": {
+    "start": "craco start",
+    "build": "craco build",
+    "test": "craco test",
+    "eject": "react-scripts eject"
+  },
   "eslintConfig": {
     "extends": [
       "react-app",
@@ -40,6 +40,7 @@
   "devDependencies": {
     "autoprefixer": "^10.7.1",
     "postcss": "^8.5.35",
+    "react-router-dom": "^7.18.8",
     "tailwindcss": "^3.4.19"
   }
 }
