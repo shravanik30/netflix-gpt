@@ -28,7 +28,12 @@ fetched trailer for trailer video
 update the store with the trailer video data
 embeded the youtube video and made it autoplay and mute
 tailwind css to make it look awesome
-
+build secondary component
+build movie list 
+build movie card 
+img cdn found from tmbd
+made the ui browse look better with tailwind
+use popular custom hook
 
 
 
